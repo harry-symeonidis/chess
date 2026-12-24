@@ -22,12 +22,7 @@ Welcome to the Chess-DOS-VirtualMachine Linux Installer! This enhanced script co
 
 ### Quick Install
 
-1. **Download the latest release:**
-    ```bash
-    curl -L -O https://github.com/harry-symeonidis/chess/releases/latest/download/install-Chess-VM.sh
-    ```
-   
-   Or download the latest script directly:
+1. **Download the script:**
     ```bash
     curl -O https://raw.githubusercontent.com/harry-symeonidis/chess/refs/heads/main/install-Chess-VM.sh
     ```
